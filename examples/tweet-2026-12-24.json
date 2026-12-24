@@ -1,0 +1,17 @@
+{
+  "note": "推文图2：东4局，我南家，倒回第4巡（立直那巡）",
+  "round": {"bakaze": "E", "kyoku": 4, "honba": 0, "kyotaku": 1},
+  "dealer": "kamicha",
+  "scores": {"me": 27100, "shimocha": 16900, "toimen": 54000, "kamicha": 21000},
+  "dora_markers": ["9s"],
+  "rivers": {
+    "kamicha":  ["1m", "C", "1p", "2m", "6s", "6s", "2s"],
+    "me":       ["9p", "3p", "C", "6s!", "5p", "2s"],
+    "shimocha": ["W", "C", "9p", "9p", "S"],
+    "toimen":   ["9s", "N", "S", "8p", "3p", "5p", "6p"]
+  },
+  "melds": {},
+  "hand": ["2m", "2m", "3m", "3m", "6m", "6m", "4s", "4s", "8s", "W", "W", "F", "F"],
+  "drawn": "6s",
+  "turn": 4
+}
