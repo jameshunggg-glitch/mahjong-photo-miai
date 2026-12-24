@@ -127,14 +127,13 @@ def simulate(t: dict) -> tuple[list[dict], list[str]]:
     scores = list(t["scores"])
     events: list[dict] = []
     seat = t["dealer_abs"]
-    my_draws = 0
     after_call = False
     while True:
         rel = rel_of[seat]
         if not after_call:
             if rel == "me":
-                my_draws += 1
-                if my_draws == t["turn"]:
+                # Stop at my draw once my river holds turn - 1 discards (calls make this differ from my draw count).
+                if idx["me"] == t["turn"] - 1:
                     events.append({"type": "tsumo", "actor": seat, "pai": t["drawn"], "_final": True})
                     break
             events.append({"type": "tsumo", "actor": seat, "pai": "?"})

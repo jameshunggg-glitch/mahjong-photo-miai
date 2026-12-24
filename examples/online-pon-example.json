@@ -1,0 +1,17 @@
+{
+  "note": "網麻截圖：南1局 我北家，碰上家的中（上家打白之後的下一張）",
+  "round": {"bakaze": "S", "kyoku": 1, "honba": 0, "kyotaku": 0},
+  "dealer": "shimocha",
+  "scores": {"me": 22700, "shimocha": 35000, "toimen": 20000, "kamicha": 22300},
+  "dora_markers": ["1m"],
+  "rivers": {
+    "shimocha": ["W", "1p", "E", "9m", "9m", "F", "2s"],
+    "toimen":   ["N", "P", "P", "7m", "2m", "8p", "7p"],
+    "kamicha":  ["W", "9s", "S", "9s", "P", "C@me", "S"],
+    "me":       ["1m", "F", "E", "8p", "5p", "4m"]
+  },
+  "melds": {"me": [{"type": "pon", "pai": "C", "consumed": ["C", "C"]}]},
+  "hand": ["4m", "5mr", "4p", "5pr", "5s", "5s", "6s", "W", "W", "F"],
+  "drawn": "C",
+  "turn": 7
+}
